@@ -103,7 +103,7 @@ function Nav() {
     ["About", "#about"],
     ["Creative Sectors", "#sectors"],
     ["Impact", "#impact"],
-    ["Opportunities", "#opportunities"],
+    ["Opportunities", "https://orangelinkedin.vercel.app/initiatives"],
     ["Partners", "#partners"],
     ["Contact", "#contact"],
   ];
@@ -147,7 +147,7 @@ function Nav() {
 
           <div className="flex items-center gap-2">
             <a
-              href="#cta"
+              href="https://orangelinkedin.vercel.app"
               className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-2.5 text-sm font-semibold text-white shadow-soft hover:bg-primary transition-all group"
             >
               Join the Movement
@@ -180,7 +180,7 @@ function Nav() {
               </a>
             ))}
             <a
-              href="#cta"
+              href="https://orangelinkedin.vercel.app"
               onClick={() => setOpen(false)}
               className="mt-2 inline-flex items-center justify-center gap-1.5 rounded-full bg-ink px-4 py-3 text-sm font-semibold text-white"
             >
@@ -223,7 +223,7 @@ function Hero() {
                 <span className="absolute inline-flex h-full w-full rounded-full bg-primary opacity-75 animate-ping" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
               </span>
-              Nigeria's Creative Economy Movement · 2025
+              Nigeria's Creative Economy Movement · 2026
             </motion.div>
 
             <motion.h1
@@ -268,7 +268,7 @@ function Hero() {
 
             <motion.div variants={fadeUp} className="flex flex-wrap items-center gap-3">
               <a
-                href="#opportunities"
+                href="https://orangelinkedin.vercel.app/initiatives"
                 className="group inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-semibold text-white shadow-soft hover:shadow-glow hover:bg-primary transition-all"
               >
                 Explore Opportunities
@@ -601,10 +601,10 @@ function Sectors() {
                 </div>
                 <p className="mt-4 text-white/75 text-base sm:text-lg leading-relaxed">{current.desc}</p>
                 <div className="mt-7 flex flex-wrap gap-3">
-                  <a href="#" className="group inline-flex items-center gap-2 rounded-full bg-gradient-sunrise px-5 py-3 text-sm font-bold text-white shadow-glow">
+                  <a href="https://orangelinkedin.vercel.app/marketplace" className="group inline-flex items-center gap-2 rounded-full bg-gradient-sunrise px-5 py-3 text-sm font-bold text-white shadow-glow">
                     Browse storefront <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition" />
                   </a>
-                  <a href="#" className="inline-flex items-center gap-2 rounded-full glass-dark px-5 py-3 text-sm font-semibold text-white">
+                  <a href="https://orangelinkedin.vercel.app/marketplace" className="inline-flex items-center gap-2 rounded-full glass-dark px-5 py-3 text-sm font-semibold text-white">
                     <Upload className="h-3.5 w-3.5" /> Sell here
                   </a>
                 </div>
@@ -724,7 +724,7 @@ function Cultural() {
               <Search className="h-4 w-4 text-primary" />
               <span>Search 9,300+ original works</span>
             </div>
-            <a href="#" className="inline-flex items-center gap-1.5 rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white hover:bg-primary transition">
+            <a href="https://orangelinkedin.vercel.app/marketplace" className="inline-flex items-center gap-1.5 rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white hover:bg-primary transition">
               View all <ArrowRight className="h-3.5 w-3.5" />
             </a>
           </motion.div>
@@ -778,10 +778,10 @@ function Cultural() {
                     </div>
                   </div>
                   <div className="mt-3 flex gap-2">
-                    <a href="#" className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-ink px-3 py-2 text-xs font-bold text-white hover:bg-primary transition">
+                    <a href="https://orangelinkedin.vercel.app/marketplace" className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-ink px-3 py-2 text-xs font-bold text-white hover:bg-primary transition">
                       <ShoppingBag className="h-3 w-3" /> Buy now
                     </a>
-                    <a href="#" className="inline-flex items-center justify-center rounded-full bg-cream px-3 py-2 text-xs font-bold text-ink hover:bg-primary/10 transition">
+                    <a href="https://orangelinkedin.vercel.app/marketplace" className="inline-flex items-center justify-center rounded-full bg-cream px-3 py-2 text-xs font-bold text-ink hover:bg-primary/10 transition">
                       Details
                     </a>
                   </div>
@@ -963,7 +963,7 @@ function Opportunities() {
                 })}
               </ul>
 
-              <a href="#" className="mt-8 inline-flex items-center gap-2 rounded-full bg-gradient-sunrise px-6 py-3.5 text-sm font-bold text-white shadow-glow hover:scale-[1.02] transition">
+              <a href="https://orangelinkedin.vercel.app/marketplace" className="mt-8 inline-flex items-center gap-2 rounded-full bg-gradient-sunrise px-6 py-3.5 text-sm font-bold text-white shadow-glow hover:scale-[1.02] transition">
                 Start selling <ArrowRight className="h-4 w-4" />
               </a>
             </div>
@@ -1008,7 +1008,7 @@ function Opportunities() {
                 })}
               </ul>
 
-              <a href="#" className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-bold text-white shadow-soft hover:bg-primary transition">
+              <a href="https://orangelinkedin.vercel.app/marketplace" className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-bold text-white shadow-soft hover:bg-primary transition">
                 Browse marketplace <ArrowRight className="h-4 w-4" />
               </a>
             </div>
@@ -1164,7 +1164,7 @@ function FinalCTA() {
               className="max-w-4xl mx-auto"
             >
               <motion.div variants={fadeUp} className="inline-flex items-center gap-2 rounded-full glass-dark px-4 py-2 text-xs font-semibold uppercase tracking-wider text-accent-warm">
-                <Sparkles className="h-3.5 w-3.5" /> Apply for 2025 Cohort
+                <Sparkles className="h-3.5 w-3.5" /> Apply for 2026 Cohort
               </motion.div>
               <motion.h2 variants={fadeUp} className="mt-6 font-display text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.02]">
                 Shape the future of <br />
@@ -1175,7 +1175,7 @@ function FinalCTA() {
               </motion.p>
               <motion.div variants={fadeUp} className="mt-10 flex flex-wrap justify-center gap-3">
                 <a
-                  href="#"
+                  href="https://orangelinkedin.vercel.app/initiatives"
                   className="group inline-flex items-center gap-2 rounded-full bg-gradient-sunrise px-7 py-4 text-sm font-bold text-white shadow-glow hover:scale-[1.03] transition-transform"
                 >
                   Apply Now <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition" />
