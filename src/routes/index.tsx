@@ -1276,6 +1276,78 @@ function Footer() {
   );
 }
 
+/* ───────────────────────── streaming platform ───────────────────────── */
+
+function StreamingPlatform() {
+  return (
+    <section className="relative py-20 lg:py-28 bg-ink text-white overflow-hidden">
+      <div className="absolute inset-0 noise opacity-20" />
+      <div className="absolute top-1/2 right-0 -translate-y-1/2 h-96 w-96 rounded-full bg-primary/20 blur-3xl" />
+      <div className="absolute bottom-0 left-1/4 h-72 w-72 rounded-full bg-green-deep/20 blur-3xl" />
+
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <motion.div
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={stagger}
+          >
+            <motion.div variants={fadeUp} className="inline-flex items-center gap-2 rounded-full glass-dark px-4 py-2 text-xs font-semibold uppercase tracking-wider text-accent-warm border border-white/10">
+              <Play className="h-3.5 w-3.5" /> Official Streaming Partner
+            </motion.div>
+            <motion.h2 variants={fadeUp} className="mt-6 font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05]">
+              Stream the best of <br />
+              <span className="italic text-gradient-sunrise">Nollywood & Music.</span>
+            </motion.h2>
+            <motion.p variants={fadeUp} className="mt-5 text-lg text-white/70 leading-relaxed">
+              Discover, watch, and listen to the pulse of Nigeria. NaijaStream is the premier destination for Nollywood blockbuster movies and the latest Afrobeat hits from our creators.
+            </motion.p>
+            <motion.div variants={fadeUp} className="mt-8 flex items-center gap-4">
+              <a
+                href="https://naijastream-swart.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-2 rounded-full bg-gradient-sunrise px-7 py-4 text-sm font-bold text-white shadow-glow hover:scale-[1.02] transition-transform"
+              >
+                Visit NaijaStream <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition" />
+              </a>
+            </motion.div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 40 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8 }}
+            className="relative"
+          >
+            <div className="relative rounded-[2rem] overflow-hidden shadow-glow border border-white/10 aspect-[4/3] group">
+              <img src={filmImg} alt="Nollywood Streaming" loading="lazy" className="absolute inset-0 h-full w-full object-cover group-hover:scale-105 transition-transform duration-[1.2s] ease-out" />
+              <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent" />
+              <div className="absolute inset-0 flex items-center justify-center">
+                <a href="https://naijastream-swart.vercel.app/" target="_blank" rel="noopener noreferrer" className="h-20 w-20 rounded-full glass flex items-center justify-center hover:scale-110 transition-transform">
+                  <Play className="h-8 w-8 text-white ml-1" />
+                </a>
+              </div>
+              <div className="absolute bottom-6 left-6 right-6 flex items-center justify-between">
+                <div>
+                  <div className="font-display text-xl font-bold text-white">NaijaStream Platform</div>
+                  <div className="text-sm text-white/70">Movies & Music</div>
+                </div>
+                <div className="flex gap-2">
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-full glass-dark"><Film className="h-4 w-4 text-white" /></span>
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-full glass-dark"><Music2 className="h-4 w-4 text-white" /></span>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ───────────────────────── page ───────────────────────── */
 
 function Index() {
@@ -1287,6 +1359,7 @@ function Index() {
       <About />
       <Pillars />
       <Sectors />
+      <StreamingPlatform />
       <Impact />
       <Cultural />
       <Stories />
